@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: letter landscape; margin: 0.3in; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color:#14161A; font-size:5.7pt; margin:0; }
+.pg1 { page-break-after: always; font-size:10.4pt; line-height:1.4; }
+.pg1 h1 { font-size:23pt; margin:0 0 4px; letter-spacing:-.01em; }
+.kicker { font-size:8pt; color:#666; margin:0 0 12px; }
+.test { font-size:13pt; margin:0 0 14px; color:#333; } .test b { color:#14161A; }
+.cols { display:flex; gap:18px; } .col { flex:1; }
+h2 { font-size:9pt; text-transform:uppercase; letter-spacing:.06em; color:#555; border-bottom:1.2px solid #14161A; padding-bottom:2px; margin:0 0 6px; }
+.why p { margin:0 0 7px; } .why b { display:block; }
+.score td { padding:3px 4px; font-size:9.6pt; border-bottom:0.5px solid #ddd; } .score td.p { text-align:right; font-weight:700; width:34px; }
+.funnel { display:flex; gap:6px; margin:4px 0 10px; } .funnel div { flex:1; background:#EEF1F4; padding:8px; text-align:center; font-size:8.6pt; color:#444; } .funnel b { display:block; font-size:13pt; color:#14161A; }
+.week p { margin:0 0 5px; }
+h1.l { font-size:12.5pt; margin:0 0 2px; } .sub { font-size:7.8pt; color:#444; margin:0 0 4px; }
+table.list { width:100%; border-collapse:collapse; table-layout:fixed; }
+.list th { text-align:left; font-size:6.6pt; text-transform:uppercase; letter-spacing:.04em; color:#555; border-bottom:1.2px solid #14161A; padding:2px 4px; }
+.list td { vertical-align:top; padding:1px 4px; border-bottom:0.5px solid #ddd; line-height:1.1; }
+tr.g td { background:#EEF1F4; font-weight:700; font-size:7.2pt; padding:2.5px 4px; border-bottom:none; }
+.n { color:#888; } .m { color:#555; } .q { font-style:italic; } .s { text-align:center; font-weight:700; }
+.st { color:#14161A; font-weight:600; } .w { color:#2b6; }
+.foot { margin-top:4px; font-size:6.6pt; color:#444; }
+</style></head><body>
+<div class="pg1">
+<h1>A hedge is worth the most where a bad quarter turns into a debt problem.</h1>
+<p class="kicker">Siddhant Tiwary · siddhanttiwary.com · Application to Selfin: Founder's Associate, Sales &amp; Trading (NYC) · Nov 2026</p>
+<p class="test">So the question that finds Selfin's next CFOs: <b>does one named, public event move 10%+ of this company's revenue, and does it carry debt that a bad quarter would put at risk?</b></p>
+<div class="cols">
+<div class="col why"><h2>Why that test works</h2>
+<p><b>1. Hedging pays where shortfalls are costly.</b>Shareholders can diversify one bad quarter away on their own. They can't undo a broken covenant or a forced raise. That is the part a hedge buys (Froot, Scharfstein &amp; Stein, 1993).</p>
+<p><b>2. Concentration makes it one event.</b>Palace books 76% of turnover from broadcasting; 93% of Sun Country's capacity runs through MSP. One outcome, one contract.</p>
+<p><b>3. Resolvability is the product.</b>A $1/$0 contract on a final league table, an FAA order or a published rental index settles at the clearinghouse with no claims adjuster. Those are the binary risks insurers decline.</p>
+<p><b>4. Debt holders are the first audience.</b>Goldman's £125m Palace loan, Lambda's $917m fully amortising GPU loan: the lender already cares about the event. A hedge can make the next facility cheaper.</p>
+</div>
+<div class="col"><h2>The scoring model (out of 100)</h2>
+<table class="score">
+<tr><td>Event moves revenue: high 25, medium 15, low 5</td><td class="p">25</td></tr>
+<tr><td>Financing pressure: debt, covenants, GPU-backed loans</td><td class="p">20</td></tr>
+<tr><td>Kalshi/Polymarket already lists the event type</td><td class="p">15</td></tr>
+<tr><td>Mid-size ($50m-$5bn revenue), no in-house desk</td><td class="p">15</td></tr>
+<tr><td>Already hedges fuel, FX or rates</td><td class="p">10</td></tr>
+<tr><td>Why now: live risk this season, recent hit, new debt</td><td class="p">10</td></tr>
+<tr><td>Warm path (YC or shared investor)</td><td class="p">5</td></tr>
+</table>
+<p style="font-size:7.6pt;color:#555;margin:4px 0 10px">Excluded: venues and competitors, and mega-caps with their own trading desks (Delta, United, Man City...).</p>
+<h2>How I found them</h2>
+<div class="funnel"><div><b>{{VERIFIED}}</b>companies checked in sports, aviation and AI compute</div><div><b>{{TOPA}}</b>tier A, next page</div><div><b>{{PAIN}}</b>of {{N}} face an event Kalshi already lists</div></div>
+</div>
+<div class="col week"><h2>What I'd do in week one</h2>
+<p><b>Mon:</b> pull the live Kalshi price for each tier-A event and draft a one-page exposure memo: implied probability, cost of a hedge, the hit if unhedged.</p>
+<p><b>Tue:</b> map the warmest path into each CFO (lenders, shared investors, YC alumni) and log it in the CRM.</p>
+<p><b>Wed–Thu:</b> send the tier-A notes with the memo attached; prep answers to "Is this legal?", "Who's the counterparty?", "How does it settle?".</p>
+<p><b>Fri:</b> script the memo drafts so the list can grow 10x, and re-score with replies.</p>
+<p style="margin-top:10px;color:#444">Model, data and sources: github.com/siddhanttiwary25-eng/selfin-prospects. Rerunning it takes one command.</p>
+</div>
+</div>
+</div>
+<h1 class="l">{{N}} companies with one event on the P&amp;L</h1>
+<p class="sub">Ranked by the model on page 1. Evidence comes from filings, club accounts and press (sources in the repo). First notes are written as a Selfin associate.</p>
+<table class="list"><colgroup><col style="width:2.3%"><col style="width:12%"><col style="width:13%"><col style="width:36%"><col style="width:32%"><col style="width:4.7%"></colgroup>
+<tr><th>#</th><th>Person</th><th>Company · scores</th><th>The exposure · the debt</th><th>First note I'd send</th><th>Fit</th></tr>
+{{ROWS}}
+</table>
+<p class="foot">A = 75+, B = 60–74, C below. Nothing here has been sent to anyone.</p>
+</body></html>

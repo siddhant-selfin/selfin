@@ -1,0 +1,24 @@
+{
+  "_note": "first_note rewrites 2026-11-28: drop greetings by first name, vary the identical compute notes, remove a secondhand Kalshi price that will go stale. Notes claim only what selfin.app publishes.",
+  "Lambda": {
+    "first_note": "Two GPU-backed loans this year ride on H100 rents. Selfin can quote a contract that pays if the H100 rental index falls below a set level."
+  },
+  "Nebius": {
+    "first_note": "Rents are rising now, which makes downside cover cheaper. Selfin gets several market makers to quote an H100 rental index contract on a regulated exchange."
+  },
+  "IREN": {
+    "first_note": "You already hedge rates on your GPU loan. Selfin adds the other half: an H100 rental index contract, quoted by several market makers on a regulated exchange."
+  },
+  "TensorWave": {
+    "first_note": "Your GPU-backed term loan rests on rental values. Selfin structures GPU rental index contracts, quoted by several market makers on a CFTC-regulated exchange."
+  },
+  "Crusoe": {
+    "first_note": "Selfin structures contracts that pay if the H100 rental index settles below a set level, quoted by several market makers on a CFTC-regulated exchange."
+  },
+  "Fluidstack": {
+    "first_note": "GPU-secured debt is one rental index away from a tight quarter. Selfin structures H100 rental index contracts, quoted by several market makers on a regulated exchange."
+  },
+  "Coventry City": {
+    "first_note": "Kalshi already lists Coventry's relegation. Selfin can turn that into a block trade sized to your exposure, quoted by several market makers, paying if relegated."
+  }
+}
