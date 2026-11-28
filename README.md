@@ -1,4 +1,4 @@
-# selfin-prospects
+# selfin
 
 Which companies need [Selfin](https://selfin.app) most? A small, rerunnable prospect model built for my application to Selfin's Founder's Associate, Sales & Trading role (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
